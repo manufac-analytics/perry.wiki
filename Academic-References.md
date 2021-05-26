@@ -5,4 +5,5 @@
 
 ### Tools
 
-1. [Chemical Identifier Resolver](https://cactus.nci.nih.gov/chemical/structure)          
+1. [Chemical Identifier Resolver](https://cactus.nci.nih.gov/chemical/structure)
+2. [InChI Software](https://www.inchi-trust.org/downloads/)          
