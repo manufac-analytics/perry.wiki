@@ -11,7 +11,7 @@ More details will be added shortly.
 
 ---
 
-- NOTE: The Purdue resource mentions that **at** critical temperature, the substance cannot be liquefied but also goes on saying that critical pressure is the pressure at which a gas at critical temperature can be liquefied. So, to resolve the contradiction, we defined critical temperature as the temperature **above** which the gas cannot be liquefied.
+- The Purdue resource mentions that **at** critical temperature, the substance cannot be liquefied but also goes on saying that critical pressure is the pressure at which a gas at critical temperature can be liquefied. So, to resolve the contradiction, we defined critical temperature as the temperature **above** which the gas cannot be liquefied.
 - [This](https://www.sciencedirect.com/science/article/pii/B9780128125724000035) resource also agrees well with our conclusion. It says that:
 > The critical temperature for a pure substance is the temperature above which the gas cannot become liquid, regardless of the applied pressure.
 
