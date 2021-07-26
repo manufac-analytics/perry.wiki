@@ -69,7 +69,7 @@ More details will be added shortly.
 - The attraction between the molecules of a cyclic group will be much stronger that the attraction between molecules in different groups. The rapid volume decrease in the critical region for these compounds is brought about by the strong intergroup forces, while the less-than-predicted rate of decrease at lower temperatures is brought about by the weaker intergroup forces.
 - Nitrogen dioxide, whose molecules dimerize, also does not conform.
 - At least one additional parameter would be needed to correlate these departure from predicted behavior.
-- The correlation also fails for those 2 liquids that exhibit the largest quantum effects, helium and hydrogen. Water conforms at reduced temperatures above ~0.82 only. Except for water (and deuterium oxide), no conforming substance has been found that does not continue to conform down to the lowest temperature at which liquid density has been measured.
+- The correlation also fails for those 2 liquids that exhibit the largest quantum effects, helium and hydrogen. Water conforms at reduced temperatures above ~0.82 only. Except for water (and deuterium oxide), the applicable range for all the conforming substances is from the triple point to the critical point.
 
 ---
 
