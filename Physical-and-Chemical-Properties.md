@@ -46,7 +46,9 @@ More details will be added shortly.
 - As mentioned above, the principle strictly applies to a fluid comprised of spherical molecules. Non-spherical or polar molecules show systematic deviations in their thermodynamic properties.
 - It is these deviations which are correlated with the acentric factor.
 - For spherical molecules, acentric factor is **almost exactly** zero. Nonspherical molecules have values above zero, but only the most severely non-spherical ones have values approaching unity.
-- If the value is small, say less than `0.2`, the departures from corresponding states are approximately linear in acentric factor.  
+- If the value is small, say less than `0.2`, the departures from corresponding states are approximately linear in acentric factor:
+
+> > > <img src="https://render.githubusercontent.com/render/math?math=Z(P_r, T_r) = Z_0(P_r, T_r) %2B w*Z_1(P_r, T_r)">  
 
 ---
 
