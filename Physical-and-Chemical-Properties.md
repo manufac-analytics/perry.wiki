@@ -9,6 +9,8 @@ More details will be added shortly.
 - **Critical Temperature** of a substance is the least temperature **above** which vapor of the substance cannot be liquefied, no matter how much pressure is applied. [Ref.](https://www.chem.purdue.edu/gchelp/liquids/critical.html)
 - **Critical Pressure** is the least pressure that will suffice to reduce that substance from the gaseous to the liquid state when at its critical temperature. [Ref.](https://www.nature.com/articles/060412e0)
 - NOTE: The Purdue resource mentions that **at** critical temperature, the substance cannot be liquefied but also goes on saying that critical pressure is the pressure at which a gas at critical temperature can be liquefied. So, to resolve the contradiction, we defined critical temperature as the temperature **above** which the gas cannot be liquefied.
+- [This](https://www.sciencedirect.com/science/article/pii/B9780128125724000035) resource also agrees well with our conclusion. It says that:
+> The critical temperature for a pure substance is the temperature above which the gas cannot become liquid, regardless of the applied pressure.
 
 3. Critical volume
 4. Critical compressibility
