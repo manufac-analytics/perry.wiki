@@ -54,14 +54,19 @@ More details will be added shortly.
 
 6. Rackett equation
 
-- Rackett has proposed an unusually simple generalized equation for predicting liquid volumes but the accuracy of this equation is moderate. [Ref.](https://pubs.acs.org/doi/pdf/10.1021/je60057a006)
-- Average deviations of `2.4%` have been reported  between the calculated and experimental liquid volumes in the past.
-- The original Racket equation used the critical volume and the critical compressibility factor as parameters. Both are subject ti large experimental errors which can severely hamper the predictive accuracy of the Rackett Equation.
-- Another generalized form of Rackett equation is:
+- **Rackett Equation** is a simple generalized equation for predicting saturated liquid density or volume as a function of reduced temperature and critical compressibility factor:
 
-> > > <img src="https://render.githubusercontent.com/render/math?math=V = V_{scr} Z_{cr} ^ {{(1-T_r)}^{2/7}}">
+> > > <img src="https://render.githubusercontent.com/render/math?math=log(V_f/V_c) = (1-T_r)^{2/7} log(Z_c)">
 
-> > > <img src="https://render.githubusercontent.com/render/math?math=V_{scr} = V^' e ^ {{-(1-T^'_r)}^{2/7} ln(0.29056 - 0.08775w)}">  
+- `V_f`: Saturated liquid volume
+- `V_c`: Critical volume
+- `T_r`: Reduced temperature
+- `Z_c`: Critical compressibility factor
+
+- Several of the conforming liquids are polar: hydrogen cyanide, ammonia, and acetone.
+- This correlation fails with certain classes of polar compounds, viz., alchohols, carboxylic acids, and nitriles.
+- It is to be noted that both the critical volume and the critical compressibility factor are subject to large experimental errors which can severely hamper the predictive accuracy of the Rackett Equation. Average deviations of `2.4%` have been reported  between the calculated and experimental liquid volumes in the past. [Ref.](https://pubs.acs.org/doi/pdf/10.1021/je60057a006)
+
 
 7. Peng Robinson (VTPR)
 8. Soave Redlich Kwong EOS
