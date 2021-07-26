@@ -1,5 +1,7 @@
 #### Important Physical & Chemical Properties, Models and Concepts
 
+More details will be added shortly.
+
 1. Critical temperature
 2. Critical pressure
 3. Critical volume
