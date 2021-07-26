@@ -7,6 +7,7 @@ More details will be added shortly.
 - [Reference: Purdue](https://www.chem.purdue.edu/gchelp/liquids/critical.html)
 - Gases can be converted to liquids by compressing the gas at a suitable temperature.
 - They become more difficult to liquefy as the temperature increases because the kinetic energies of the particles that make up the gas also increase.
+- **Critical Temperature** of a substance is the temperature **at and above** which vapor of the substance cannot be liquefied, no matter how much pressure is applied.
 
 3. Critical volume
 4. Critical compressibility
