@@ -17,7 +17,10 @@ More details will be added shortly.
 
 ---
 
-3. Critical volume
+#### Critical volume
+
+The volume of a fixed mass of a fluid in its critical state, i.e., when it is at its critical temperature and pressure. [Ref.](https://www.oxfordreference.com/view/10.1093/oi/authority.20110803095648592)
+
 4. Critical compressibility
 5. Acentric factor
 6. Rackett equation
