@@ -20,10 +20,12 @@ More details will be added shortly.
 
 #### Critical Compressibility Factor
 
-- The compressibility factor measures the deviation of a real gas from ideal behaviour. [Ref.](https://books.google.co.in/books/about/A_Textbook_of_Chemical_Engineering_Therm.html?id=hE3haLe0HRMC)
+- The **compressibility factor** measures the deviation of a real gas from ideal behaviour. [Ref.](https://books.google.co.in/books/about/A_Textbook_of_Chemical_Engineering_Therm.html?id=hE3haLe0HRMC)
 - It is the ratio of the volume of a real gas at a set of specified temperature and pressure to the volume occupied by the gas at the same temperature and pressure if it were an ideal gas.
 - The compressibility factor of a perfect gas has a value of unity at all conditions.
-- Since a real gas behave ideally as pressure is reduced, the compressibility factor of a real gas approached unity as the pressure is reduced to zero. 
+- Since a real gas behave ideally as pressure is reduced, the compressibility factor of a real gas approached unity as the pressure is reduced to zero.
+- The compressibility factor of a real gas can be less or more than unity depending on the temperature and pressure of the gas.
+- **Critical Compressibility Factor** is the compressibility factor of a gas at critical temperature and critical pressure. 
 
 5. Acentric factor
 6. Rackett equation
