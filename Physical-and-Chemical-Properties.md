@@ -25,7 +25,20 @@ More details will be added shortly.
 - The compressibility factor of a perfect gas has a value of unity at all conditions.
 - Since a real gas behave ideally as pressure is reduced, the compressibility factor of a real gas approached unity as the pressure is reduced to zero.
 - The compressibility factor of a real gas can be less or more than unity depending on the temperature and pressure of the gas.
-- **Critical Compressibility Factor** is the compressibility factor of a gas at critical temperature and critical pressure. 
+- **Critical Compressibility Factor** is the compressibility factor of a gas at critical temperature and critical pressure.
+
+---
+
+#### Principle of Corresponding States
+
+- **Principle of Corresponding States** states that all gases when compared at the same reduced temperature and the reduced pressure, have **approximately** the same compressibility factor and all deviate from the ideal behaviour to the same extent. [Ref.](https://books.google.co.in/books/about/A_Textbook_of_Chemical_Engineering_Therm.html?id=hE3haLe0HRMC)
+- The reduced variables are obtained by dividing the actual variables by the corresponding critical constants.
+- The compressibility factor of any single component substance is thus a function of only two properties, usually the reduced temperature and reduced pressure.
+- It is to be noted that this principle is only an approximation and works the best for gases composed of spherical molecules; for non-spherical or polar molecules it fails.
+- Its significance is that it enables one to coordinate the properties of a range of gases to a single diagram, viz., generalized compressibility chart.
+- The generalized compressibility charts provide one of the best means of expressing the deviation from ideal behavior. When precise EOS is not available, these charts provide a convenient method for the evaluation of compressibility factor. The average deviation of the values from the experimental results is within `5%`.
+
+--- 
 
 5. Acentric factor
 6. Rackett equation
