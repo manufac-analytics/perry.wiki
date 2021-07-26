@@ -52,21 +52,20 @@ More details will be added shortly.
 
 ---
 
-6. Rackett equation
+#### Rackett equation
 
-- **Rackett Equation** is a simple generalized equation for predicting saturated liquid density or volume as a function of reduced temperature and critical compressibility factor:
+- **Rackett Equation** is a simple generalized equation for predicting saturated liquid density or volume as a function of reduced temperature and critical compressibility factor ([Ref.](https://pubs.acs.org/doi/pdf/10.1021/je60047a012)):
 
 > > > <img src="https://render.githubusercontent.com/render/math?math=log(V_f/V_c) = (1-T_r)^{2/7} log(Z_c)">
 
-- `V_f`: Saturated liquid volume
-- `V_c`: Critical volume
-- `T_r`: Reduced temperature
-- `Z_c`: Critical compressibility factor
-
-- Several of the conforming liquids are polar: hydrogen cyanide, ammonia, and acetone.
-- This correlation fails with certain classes of polar compounds, viz., alchohols, carboxylic acids, and nitriles.
+- `V_f`: Saturated liquid volume; `V_c`: Critical volume; `T_r`: Reduced temperature; `Z_c`: Critical compressibility factor
 - It is to be noted that both the critical volume and the critical compressibility factor are subject to large experimental errors which can severely hamper the predictive accuracy of the Rackett Equation. Average deviations of `2.4%` have been reported  between the calculated and experimental liquid volumes in the past. [Ref.](https://pubs.acs.org/doi/pdf/10.1021/je60057a006)
 
+#### Conformance with Rackett Equation
+
+- Several of the conforming liquids are polar: hydrogen cyanide, ammonia, and acetone.
+- This correlation fails with certain classes of polar compounds, viz., alcohols, carboxylic acids, and nitriles.
+- Molecules
 
 7. Peng Robinson (VTPR)
 8. Soave Redlich Kwong EOS
