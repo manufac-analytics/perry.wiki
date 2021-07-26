@@ -73,7 +73,7 @@ More details will be added shortly.
 
 ---
 
-### Equations of States
+#### Equations of States
 
 --- 
 
