@@ -4,10 +4,11 @@ More details will be added shortly.
 
 #### Critical Temperature & Pressure
 
-- [Reference: Purdue](https://www.chem.purdue.edu/gchelp/liquids/critical.html)
 - Gases can be converted to liquids by compressing the gas at a suitable temperature.
 - They become more difficult to liquefy as the temperature increases because the kinetic energies of the particles that make up the gas also increase.
-- **Critical Temperature** of a substance is the temperature **at and above** which vapor of the substance cannot be liquefied, no matter how much pressure is applied.
+- **Critical Temperature** of a substance is the least temperature **above** which vapor of the substance cannot be liquefied, no matter how much pressure is applied. [Ref.](https://www.chem.purdue.edu/gchelp/liquids/critical.html)
+- **Critical Pressure** is the least pressure that will suffice to reduce that substance from the gaseous to the liquid state when at its critical temperature. [Ref.](https://www.nature.com/articles/060412e0)
+- NOTE: The Purdue resource mentions that **at** critical temperature, the substance cannot be liquefied but also goes on saying that critical pressure is the pressure at which a gas at critical temperature can be liquefied. So, to resolve the contradiction, we defined critical temperature as the temperature **above** which the gas cannot be liquefied.
 
 3. Critical volume
 4. Critical compressibility
