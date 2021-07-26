@@ -2,8 +2,12 @@
 
 More details will be added shortly.
 
-1. Critical temperature
-2. Critical pressure
+#### Critical Temperature & Pressure
+
+- [Reference: Purdue](https://www.chem.purdue.edu/gchelp/liquids/critical.html)
+- Gases can be converted to liquids by compressing the gas at a suitable temperature.
+- They become more difficult to liquefy as the temperature increases because the kinetic energies of the particles that make up the gas also increase.
+
 3. Critical volume
 4. Critical compressibility
 5. Acentric factor
