@@ -87,16 +87,11 @@ More details will be added shortly.
 9. Corresponding States (CS) methods
 10. Ideal gas enthalpy of formation
 11. Ideal gas Gibbs energy of formation
-12. Vapor pressure equation
-13. Ideal gas heat capacity equation
-14. Liquid heat capacoty equation
-15. Liquid thermal conductivity equation
-16. Liquid viscosity equation
-17. Liquid density equation
-18. Vapor viscosity equation
-19. Vapor thermal conductivity equation
-20. Solid heat capacity equation
-21. Solid density equation
+12. Vapor pressure
+14. heat capacity
+15. thermal conductivity
+16. viscosity
+17. density
 22. Normal boiling point
 23. UNIQUAC
 24. Temperature of fusion
