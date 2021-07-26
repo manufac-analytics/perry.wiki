@@ -82,16 +82,23 @@ More details will be added shortly.
 
 --- 
 
+#### Viscosity
+
+#### Density
+
+#### Heat Capacity
+
+#### Thermal Conductivity
+
+#### Vapor Pressure
+
+---
+
 7. Peng Robinson (VTPR)
 8. Soave Redlich Kwong EOS
 9. Corresponding States (CS) methods
 10. Ideal gas enthalpy of formation
 11. Ideal gas Gibbs energy of formation
-12. Vapor pressure
-14. heat capacity
-15. thermal conductivity
-16. viscosity
-17. density
 22. Normal boiling point
 23. UNIQUAC
 24. Temperature of fusion
