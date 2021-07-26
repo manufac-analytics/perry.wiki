@@ -75,6 +75,11 @@ More details will be added shortly.
 
 #### Equations of States
 
+- The thermodynamic state of a single homogeneous fluid may be specified by properties such as pressure, temperature, and volume. An **Equation of State** is a functional relationship between these 3 variables. [Ref.](https://books.google.co.in/books/about/A_Textbook_of_Chemical_Engineering_Therm.html?id=hE3haLe0HRMC)
+- The most simple EOS is the one applicable for ideal gases. On a molecular level, an ideal gas may be treated as the one for which:
+a. the size of the molecules is very small compared to the distance between them so that the volume of the molecules is negligible in comparison with the total volume of the gas, and
+b. the intermolecular forces are negligibly small.
+
 --- 
 
 7. Peng Robinson (VTPR)
