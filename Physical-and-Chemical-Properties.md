@@ -40,7 +40,16 @@ More details will be added shortly.
 
 --- 
 
-5. Acentric factor
+#### Acentric factor
+
+- The **Acentric Factor** was first proposed by Pitzer as a measure of the amount by which the thermodynamic properties of a particular substance differ from those predicted by the Principle of Corresponding States. [Ref.](https://www.thermopedia.com/content/287/)
+- As mentioned above, the principle strictly applies to a fluid comprised of spherical molecules. Non-spherical or polar molecules show systematic deviations in their thermodynamic properties.
+- It is these deviations which are correlated with the acentric factor.
+- For spherical molecules, acentric factor is **almost exactly** zero. Nonspherical molecules have values above zero, but only the most severely non-spherical ones have values approaching unity.
+- If the value is small, say less than `0.2`, the departures from corresponding states are approximately linear in acentric factor.  
+
+---
+
 6. Rackett equation
 7. Peng Robinson (VTPR)
 8. Soave Redlich Kwong EOS
