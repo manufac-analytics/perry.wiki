@@ -84,6 +84,9 @@ More details will be added shortly.
 
 #### Viscosity
 
+- When 2 solid bodies in contact move relative to each other, a friction force develops at the contact surface in the direction opposite to motion. To move a table on the floor, for example, we have to apply a force to the table in the horizontal direction large enough to overcome the friction force. The magnitude of the force needed to move the table depends on the friction coefficient between the table legs and the floor. [Ref.](https://g.co/kgs/ukgjNS)
+- The situation is similar when a fluid moves relative to solid or when 2 fluids move relative to each other. We move with relative ease in air, but not so in water. Moving in oil would be even more difficult, as can be observed by the slower downward motion of a glass ball dropped in a tube filled with oil. It appears that there is a property that represent the internal resistance of fluid to motion and that property is called **Viscosity**.
+
 #### Density
 
 #### Heat Capacity
