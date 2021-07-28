@@ -122,11 +122,11 @@ More details will be added shortly.
 - In a gas, the intermolecular forces are negligible, and the gas molecules at high temperatures move randomly at higher velocities. This results in more molecular collisions per unit volume per unit time and therefore in greater resistance to flow. The kinetic theory of gases predicts the viscosity of gases to be proportional to the square root of temperature.
 - Note that the viscosities of different fluids can differ by several orders of magnitude. Liquids, in general, are much more viscous than gases.
 
-#### Heat Capacity
+#### Surface Tension
 
 #### Thermal Conductivity
+#### Heat Capacity
 
-#### Surface Tension
 
 ---
 
