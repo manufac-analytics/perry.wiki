@@ -82,6 +82,14 @@ More details will be added shortly.
 
 --- 
 
+#### Density
+
+...
+
+#### Vapor Pressure
+
+...
+
 #### Viscosity
 
 - When 2 solid bodies in contact move relative to each other, a friction force develops at the contact surface in the direction opposite to motion. To move a table on the floor, for example, we have to apply a force to the table in the horizontal direction large enough to overcome the friction force. The magnitude of the force needed to move the table depends on the friction coefficient between the table legs and the floor. [Ref.](https://g.co/kgs/ukgjNS)
@@ -101,13 +109,9 @@ More details will be added shortly.
 - In a gas, the intermolecular forces are negligible, and the gas molecules at high temperatures move randomly at higher velocities. This results in more molecular collisions per unit volume per unit time and therefore in greater resistance to flow. The kinetic theory of gases predicts the viscosity of gases to be proportional to the square root of temperature.
 - Note that the viscosities of different fluids can differ by several orders of magnitude. Liquids, in general, are much more viscous than gases.
 
-#### Density
-
 #### Heat Capacity
 
 #### Thermal Conductivity
-
-#### Vapor Pressure
 
 #### Surface Tension
 
