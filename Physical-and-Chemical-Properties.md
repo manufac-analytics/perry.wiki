@@ -84,10 +84,10 @@ More details will be added shortly.
 
 #### Density
 
-- **Density** is defined as mass per unit volume.
+- **Density** is defined as mass per unit volume. [Ref.](https://g.co/kgs/ukgjNS)
 - The density of a substance, in general, depends on temperature and pressure. The density of most gases is proportional to pressure and inversely proportional to temperature. Liquids and solids, on the other hand, are essentially incompressible substances and the variation of their density with pressure is usually negligible. The density of liquids and solids depends more strongly on temperature than it does on pressure.
 
-#### Vapor Pressure
+#### Vapor Pressure and Cavitation
 
 ...
 
