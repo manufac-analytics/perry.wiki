@@ -87,13 +87,21 @@ More details will be added shortly.
 - **Density** is defined as mass per unit volume. [Ref.](https://g.co/kgs/ukgjNS)
 - The density of a substance, in general, depends on temperature and pressure. The density of most gases is proportional to pressure and inversely proportional to temperature. Liquids and solids, on the other hand, are essentially incompressible substances and the variation of their density with pressure is usually negligible. The density of liquids and solids depends more strongly on temperature than it does on pressure.
 
-#### Vapor Pressure and Cavitation
+#### Vapor Pressure
 
 - Temperature and pressure are dependent properties for pure substances during phase-change processes, and there is one-to-one correspondence between temperature and pressure. At a given pressure, the temperature at which a pure substance changes phase is called the saturation temperature. At a given pressure, the temperature at which a pure substance changes phase is called the _saturation temperature_. Likewise, at a goven temperature, the pressure at which a pure substance changes phase is called the _saturation pressure_.
 - The **vapor pressure** of a pure substance is defined as the pressure exerted by its vapor in phase equilibrium with tis liquid at a given temperature. Vapor pressure is a property of the pure substance, and turns out to be identical to the saturation pressure of the liquid.
 - **Partial pressure**, on the other hand, is defined as the pressure of a gas or vapor in a mixture with other gases. For example, atmospheric air is a mixture of dry air and water vapor, and atmospheric air is the sum of the partial pressure of dry air and the partial pressure of water vapor. The partial pressure of water vapor constitutes a small fraction (usually under `3%`) of the atmospheric pressure since air is mostly nitrogen and oxygen.
 - The partial pressure of a vapor must be less than or equal to the vapor pressure if there is no liquid present. However, when both vapor and liquid are present and the system is in phase equilibrium, the partial pressure of the vapor must equal the vapor pressure, and the system is said to be saturated.
 - The rate of evaporation from open water bodies is controlled by the difference between the vapor pressure and the partial pressure. For example, the vapor pressure of water at `20 deg. C` is `2.34 kPa`. Therefore, a bucket of water at `20 deg. C` left in a room with dry air at `1 atm` will continue evaporating until one of two things happens: the water evaporates away (there is not enough water to establish phase equilibrium in the romm), or the evaporation stops when the partial pressure of the water vapor in the room rises to `2.34 kPa` at which point phase equilibrium is established.
+- For phase-change processes between the liquid and vapor phases of a pure substance, the saturation pressure and the vapor pressure are equivalent since the vapor is pure. Vapor pressure increases with temperature. Thus, a substance at higher pressure boils at higher temperature. For example, water boils at `134 deg. C` in a pressure cooker operating at `3 atm` absolute pressure, but it boils at `93 deg. C` in an ordinary pan at a `2000-m` elevation, where the atmospheric pressure is `0.8 atm`.
+
+#### Vapor Pressure and Cavitation
+
+- There is a possibility of the liquid pressure in liquid-flow systems dropping below the vapor pressure at some locations, and the resulting unplanned vaporization. For example, water at `10 deg. C` may vaporize and form bubbles at locations where the pressure drops below `1.23 kPa`. 
+- The vapor bubbles collapse as they are swept away from the low-pressure regions, generating highly destructive, extremely high pressure waves. 
+- This phenomemon, which is a common cause for drop in performance and even the erosion of impleller blades, is called **cavitation**, and is an important consideration in the design of hydraulic turbines and pumps.
+- Cavitation must be avoided (or at least minimized) in most flow systems since it reduces performance, generates annoying vibrations and noise, and causes  damage to equipment. The presence of cavitation in a flow system can be sensed by its characteristic tumbling sound.
 
 #### Viscosity
 
