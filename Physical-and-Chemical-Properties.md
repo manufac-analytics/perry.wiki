@@ -91,7 +91,7 @@ More details will be added shortly.
 - For non-Newtonian fluids, the relationship between shear stress and rate of deformation is not linear. The slope of the curve is referred to as the _apparent viscosity_ of the fluid.
 - Fluids for which the apparent viscosity increases with the rate of deformation (such as solutions with suspended starch or sand) are referred to as _dilatant_ or shear thickening fluids, and those that exhibit the opposite behavior (such as some paints, polymer solutions, and fluid with suspended particles) are referred to as _pseudoplastic_ or shear thinning fluids. 
 - Some materials such as toothpaste can resist a finite shear and thus behave as a solid, but deform continuously when the shear stress exceeds the yield stress and behave as a fluid. Such materials are referred to as _Bingham plastics_.
-- In fluid mechanics, the ratio of dynamic viscosity to density appears frequently. For convenience, this ratio is given the name _kinematic viscosity_.
+- In fluid mechanics, the ratio of dynamic viscosity to density appears frequently. For convenience, this ratio is given the name _kinematic viscosity_. Two common units of kinematic viscosity are: `m^2/s` and `stoke` (`1 stoke = 0.0001 m^2/s`).
 
 #### Density
 
