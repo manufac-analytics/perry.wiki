@@ -97,6 +97,8 @@ More details will be added shortly.
 
 #### Vapor Pressure
 
+#### Surface Tension
+
 ---
 
 7. Peng Robinson (VTPR)
