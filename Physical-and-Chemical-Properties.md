@@ -93,6 +93,14 @@ More details will be added shortly.
 - Some materials such as toothpaste can resist a finite shear and thus behave as a solid, but deform continuously when the shear stress exceeds the yield stress and behave as a fluid. Such materials are referred to as _Bingham plastics_.
 - In fluid mechanics, the ratio of dynamic viscosity to density appears frequently. For convenience, this ratio is given the name _kinematic viscosity_. Two common units of kinematic viscosity are: `m^2/s` and `stoke` (`1 stoke = 0.0001 m^2/s`).
 
+#### Viscosity Dependence on Temperature and Pressure
+
+- In general, the viscosity of fluid depends on both temperature and pressure, although the dependence on pressure is weak. For liquids, both dynamic and kinematic viscosities are practically independent of pressure, and any small variation with pressure is usually disregarded, except at extremely high pressures.
+- For gases, this is also the case for dynamic viscosity (at low to moderate pressure), but not for kinematic viscosity since the density of a gas is proportional to its pressure.
+- Viscosity is due to the internal frictional force that develops between different layers of fluids as they are forced to move relative to each other. The viscosity of a fluid is directly related to the pumping power needed to transport a fluid in a pipe or to move a body through a fluid. Viscosity is caused by the cohesive forces between the molecules in liquids and by the molecular collisions in gases, and it varies greatly with temperature. The viscosity of liquids decreases with temperature, whereas the viscosity of gases increases with temperature. This is because in a liquid the molecules possess more energy at higher temperatures, and they can oppose the large cohesive intermolecular forces more strongly. As a result, the energised liquid molecules can move more freely.
+- In a gas, the intermolecular forces are negligible, and the gas molecules at high temperatures move randomly at higher velocities. This results in more molecular collisions per unit volume per unit time and therefore in greater resistance to flow. The kinetic theory of gases predicts the viscosity of gases to be proportional to the square root of temperature.
+- Note that the viscosities of different fluids can differ by several orders of magnitude. Liquids, in general, are much more viscous than gases.
+
 #### Density
 
 #### Heat Capacity
