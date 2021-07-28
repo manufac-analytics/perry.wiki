@@ -48,7 +48,7 @@ More details will be added shortly.
 - For spherical molecules, acentric factor is **almost exactly** zero. Nonspherical molecules have values above zero, but only the most severely non-spherical ones have values approaching unity.
 - If the value is small, say less than `0.2`, the departures from corresponding states are approximately linear in acentric factor:
 
-> > > <img src="https://render.githubusercontent.com/render/math?math=Z(P_r, T_r) = Z_0(P_r, T_r) %2B w*Z_1(P_r, T_r)">  
+> > <img src="https://render.githubusercontent.com/render/math?math=Z(P_r, T_r) = Z_0(P_r, T_r) %2B w*Z_1(P_r, T_r)">  
 
 ---
 
@@ -56,7 +56,7 @@ More details will be added shortly.
 
 - **Rackett Equation** is a simple generalized equation for predicting saturated liquid density or volume as a function of reduced temperature and critical compressibility factor ([Ref.](https://pubs.acs.org/doi/pdf/10.1021/je60047a012)):
 
-> > > <img src="https://render.githubusercontent.com/render/math?math=log(V_f/V_c) = (1-T_r)^{2/7} log(Z_c)">
+> > <img src="https://render.githubusercontent.com/render/math?math=log(V_f/V_c) = (1-T_r)^{2/7} log(Z_c)">
 
 - `V_f`: Saturated liquid volume; `V_c`: Critical volume; `T_r`: Reduced temperature; `Z_c`: Critical compressibility factor
 - It is to be noted that both the critical volume and the critical compressibility factor are subject to large experimental errors which can severely hamper the predictive accuracy of the Rackett Equation. Average deviations of `2.4%` have been reported  between the calculated and experimental liquid volumes in the past. [Ref.](https://pubs.acs.org/doi/pdf/10.1021/je60057a006)
@@ -84,7 +84,8 @@ More details will be added shortly.
 
 #### Density
 
-...
+- **Density** is defined as mass per unit volume.
+- The density of a substance, in general, depends on temperature and pressure. The density of most gases is proportional to pressure and inversely proportional to temperature. Liquids and solids, on the other hand, are essentially incompressible substances and the variation of their density with pressure is usually negligible. The density of liquids and solids depends more strongly on temperature than it does on pressure.
 
 #### Vapor Pressure
 
