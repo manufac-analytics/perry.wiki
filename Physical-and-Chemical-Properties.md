@@ -174,6 +174,16 @@ Thermal conductivity of a material can be defined as the rate of heat transfer t
 
 The thermal conductivities of materials vary over a wide range. The thermal conductivities of gases such as air vary by a factor of `10^4` from those of pure metals such as copper. Note that pure crystals and metals have the highest thermal conductivities, and gases and insulating materials have the lowest. One of the best solid insulators compared to the conventional insulators is _aerogel_.
 
+#### Thermal Conductivity Dependence on Temperature and Pressure
+
+Temperature is a measure of the kinetic energies of the particles such as the molecules or atoms of a substance. In a liquid or gas, the kinetic energy of the molecules is due to their random translational motion as well as their vibrational and rotational motions. When 2 molecules possessing different kinetic energies collide, part of the kinetic energy of the more energetic (higher-temperature) molecule is transferred to the less energetic (lower-temperature) molecule, much the same as when 2 elastic balls of the same at different velocities collide and part of the kinetic energy of the faster ball is transferred to the slower one. [Ref.](https://www.goodreads.com/book/show/28902.Heat_and_Mass_Transfer)
+
+The higher the temperature, the faster the molecules move, and the higher the number of such collisions, the better the heat transfer.
+
+The kinetic theory of gases predicts, and the experiments confirm, that the thermal conductivity of gases is proportional to the square root of the thermodynamic temperature and inversely proportional to the square root of the molar mass.
+
+The thermal conductivity of gases is independent of pressure in a wide range of pressures encountered in practice.
+
 #### Thermal Diffusivity
 
 ---
