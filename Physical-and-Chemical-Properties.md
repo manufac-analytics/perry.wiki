@@ -158,7 +158,7 @@ In the analysis of systems that involve fluid flow, we often encounter the combi
 
 The specific heat at constant pressure is greater than specific heat at constant volume because at constant pressure the system is allowed to expand, and the energy for this expansion work must also be supplied to the system. For ideal gases, these 2 specific heats are related to each other by:
 
-> > <img src="https://render.githubusercontent.com/render/math?math=c_P = R + c_V">
+> > <img src="https://render.githubusercontent.com/render/math?math=c_P = R %2B c_V">
 
 #### Thermal Conductivity
 
