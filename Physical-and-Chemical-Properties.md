@@ -160,6 +160,10 @@ The specific heat at constant pressure is greater than specific heat at constant
 
 > > <img src="https://render.githubusercontent.com/render/math?math=c_P = R %2B c_V">
 
+A common unit for specific heat is `kJ/kg.K`.
+
+The specific heats of a substance, in general, depend on 2 independent properties such as temperature and pressure. For an ideal gas, however, they depend on temperature only. At low pressures, all real gases approach ideal gas behavior, and therefore their specific heats depend on temperature only. The specific heat of incompressible substances also depend on temperature only.
+
 #### Thermal Conductivity
 
 #### Heat Capacity
