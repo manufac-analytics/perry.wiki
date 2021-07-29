@@ -208,7 +208,17 @@ The temperature dependence of thermal conductivity causes considerable complexit
 
 In heat transfer analysis, a material is normally assumed to be _isotropic_; that is, to have uniform properties in all directions. This assumption is realistic for most materials, except those that exhibit different structural characteristics in different directions, such as laminated composite materials and wood. The thermal conductivity of wood across the grain, for example, is different that that parallel to the grain.
 
+#### Heat Capacity
+
+The product of density and specific heat is often encountered in heat transfer analysis, and is called **heat capacity**. Both the specific heat and heat capacity represent the heat storage capability of a material. But specific heat is on _per unit mass_ basis (`J/kg.K`), whereas heat capacity is on _per unit volume_ basis (`J/m^3.K`).
+
 #### Thermal Diffusivity
+
+In the transient heat conduction analysis, **thermal diffusivity** represent how fast heat diffuses through a material and is defined as the ratio of _thermal conductivity_ (heat conducted through the material) and _heat capacity_ (heat stored per unit volume).
+
+The larger the thermal diffusivity, the faster the propagation of heat into the medium. A small value of thermal diffusivity means that heat is mostly absorbed by the material and a small amount of heat is conducted further.
+
+At `20 deg. C`, the the thermal diffusivity ranges from `0.14e-6 m^2/s` for water to `149e-6 m^2/s` for silver, which is a difference of more than a thousand times. Also note that the thermal diffusivities of beef and water are the same. This is not surprising, since meat as well as fresh vegetables and fruits are mostly water, and thus they possess the thermal properties of water.
 
 ---
 
