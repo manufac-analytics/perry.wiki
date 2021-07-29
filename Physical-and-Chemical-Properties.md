@@ -216,7 +216,8 @@ At `20 deg. C`, the thermal diffusivity ranges from `0.14e-6 m^2/s` for water to
 
 - Equations of state represent the cornerstone of thermodynamic models. [Ref.](https://www.sciencedirect.com/science/article/pii/S259014002030006X)
 - The thermodynamic state of a single homogeneous fluid may be specified by properties such as pressure, temperature, and volume. An **Equation of State** is a functional relationship between these 3 variables. [Ref.](https://books.google.co.in/books/about/A_Textbook_of_Chemical_Engineering_Therm.html?id=hE3haLe0HRMC)
-- The most simple EOS is the one applicable for ideal gases. On a molecular level, an ideal gas may be treated as the one for which:
+- The most simple EOS is the one applicable for ideal gases.
+- On a molecular level, an ideal gas may be treated as the one for which:
 
 1. the size of the molecules is very small compared to the distance between them so that the volume of the molecules is negligible in comparison with the total volume of the gas, and
 1. the intermolecular forces are negligibly small.
