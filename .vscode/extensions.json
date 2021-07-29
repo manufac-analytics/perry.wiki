@@ -1,8 +1,6 @@
 {
-    "recommendations": [
-        "streetsidesoftware.code-spell-checker",
-        "adamvoss.vscode-languagetool-en",
-        "adamvoss.vscode-languagetool",
-        "davidlday.languagetool-linter"
-    ]
+  "recommendations": [
+    "streetsidesoftware.code-spell-checker",
+    "esbenp.prettier-vscode"
+  ]
 }
