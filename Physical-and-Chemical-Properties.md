@@ -166,7 +166,7 @@ The specific heats of a substance, in general, depend on 2 independent propertie
 
 #### Thermal Conductivity
 
-#### Heat Capacity
+#### Thermal Diffusivity
 
 ---
 
