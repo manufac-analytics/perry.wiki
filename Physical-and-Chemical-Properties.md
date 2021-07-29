@@ -14,7 +14,7 @@ More details will be added shortly.
 
 - The Purdue resource mentions that **at** critical temperature, the substance cannot be liquefied but also goes on saying that critical pressure is the pressure at which a gas at critical temperature can be liquefied. So, to resolve the contradiction, we defined critical temperature as the temperature **above** which the gas cannot be liquefied.
 - [This](https://www.sciencedirect.com/science/article/pii/B9780128125724000035) resource also agrees well with our conclusion. It says that:
-> The critical temperature for a pure substance is the temperature above which the gas cannot become liquid, regardless of the applied pressure.
+  > The critical temperature for a pure substance is the temperature above which the gas cannot become liquid, regardless of the applied pressure.
 
 ---
 
@@ -38,7 +38,7 @@ More details will be added shortly.
 - Its significance is that it enables one to coordinate the properties of a range of gases to a single diagram, viz., generalized compressibility chart.
 - The generalized compressibility charts provide one of the best means of expressing the deviation from ideal behavior. When precise EOS is not available, these charts provide a convenient method for the evaluation of compressibility factor. The average deviation of the values from the experimental results is within `5%`.
 
---- 
+---
 
 #### Acentric factor
 
@@ -48,7 +48,7 @@ More details will be added shortly.
 - For spherical molecules, acentric factor is **almost exactly** zero. Nonspherical molecules have values above zero, but only the most severely non-spherical ones have values approaching unity.
 - If the value is small, say less than `0.2`, the departures from corresponding states are approximately linear in acentric factor:
 
-> > <img src="https://render.githubusercontent.com/render/math?math=Z(P_r, T_r) = Z_0(P_r, T_r) %2B w*Z_1(P_r, T_r)">  
+> > <img src="https://render.githubusercontent.com/render/math?math=Z(P_r, T_r) = Z_0(P_r, T_r) %2B w*Z_1(P_r, T_r)">
 
 ---
 
@@ -59,7 +59,7 @@ More details will be added shortly.
 > > <img src="https://render.githubusercontent.com/render/math?math=log(V_f/V_c) = (1-T_r)^{2/7} log(Z_c)">
 
 - `V_f`: Saturated liquid volume; `V_c`: Critical volume; `T_r`: Reduced temperature; `Z_c`: Critical compressibility factor
-- It is to be noted that both the critical volume and the critical compressibility factor are subject to large experimental errors which can severely hamper the predictive accuracy of the Rackett Equation. Average deviations of `2.4%` have been reported  between the calculated and experimental liquid volumes in the past. [Ref.](https://pubs.acs.org/doi/pdf/10.1021/je60057a006)
+- It is to be noted that both the critical volume and the critical compressibility factor are subject to large experimental errors which can severely hamper the predictive accuracy of the Rackett Equation. Average deviations of `2.4%` have been reported between the calculated and experimental liquid volumes in the past. [Ref.](https://pubs.acs.org/doi/pdf/10.1021/je60057a006)
 
 #### Conformance with Rackett Equation
 
@@ -77,10 +77,11 @@ More details will be added shortly.
 
 - The thermodynamic state of a single homogeneous fluid may be specified by properties such as pressure, temperature, and volume. An **Equation of State** is a functional relationship between these 3 variables. [Ref.](https://books.google.co.in/books/about/A_Textbook_of_Chemical_Engineering_Therm.html?id=hE3haLe0HRMC)
 - The most simple EOS is the one applicable for ideal gases. On a molecular level, an ideal gas may be treated as the one for which:
+
 1. the size of the molecules is very small compared to the distance between them so that the volume of the molecules is negligible in comparison with the total volume of the gas, and
 1. the intermolecular forces are negligibly small.
 
---- 
+---
 
 #### Density
 
@@ -98,10 +99,10 @@ More details will be added shortly.
 
 #### Vapor Pressure and Cavitation
 
-- There is a possibility of the liquid pressure in liquid-flow systems dropping below the vapor pressure at some locations, and the resulting unplanned vaporization. For example, water at `10 deg. C` may vaporize and form bubbles at locations where the pressure drops below `1.23 kPa` (such as tip regions of impeller blades or suction sides of pumps). 
-- The vapor bubbles collapse as they are swept away from the low-pressure regions, generating highly destructive, extremely high pressure waves. 
+- There is a possibility of the liquid pressure in liquid-flow systems dropping below the vapor pressure at some locations, and the resulting unplanned vaporization. For example, water at `10 deg. C` may vaporize and form bubbles at locations where the pressure drops below `1.23 kPa` (such as tip regions of impeller blades or suction sides of pumps).
+- The vapor bubbles collapse as they are swept away from the low-pressure regions, generating highly destructive, extremely high pressure waves.
 - This phenomenon, which is a common cause for drop in performance and even the erosion of impeller blades, is called **cavitation**, and is an important consideration in the design of hydraulic turbines and pumps.
-- Cavitation must be avoided (or at least minimized) in most flow systems since it reduces performance, generates annoying vibrations and noise, and causes  damage to equipment. The presence of cavitation in a flow system can be sensed by its characteristic tumbling sound.
+- Cavitation must be avoided (or at least minimized) in most flow systems since it reduces performance, generates annoying vibrations and noise, and causes damage to equipment. The presence of cavitation in a flow system can be sensed by its characteristic tumbling sound.
 
 #### Viscosity
 
@@ -110,7 +111,7 @@ More details will be added shortly.
 - Fluids for which the rate of deformation is linearly proportional to the shear stress are called Newtonian fluids. E.g., water, air, gasoline, oils, etc.
 - The constant of proportionality is called dynamic viscosity of the fluid, whose unit is `kg/m.s` or `N.s/m^2`. A common unit of viscosity is `Poise`, which is equivalent to `0.1 Pa.s`. The viscosity of water at `20 deg. C` is `1.002 centipoise`, and thus, the unit `centipoise` serves as a useful reference.
 - For non-Newtonian fluids, the relationship between shear stress and rate of deformation is not linear. The slope of the curve is referred to as the _apparent viscosity_ of the fluid.
-- Fluids for which the apparent viscosity increases with the rate of deformation (such as solutions with suspended starch or sand) are referred to as _dilatant_ or shear thickening fluids, and those that exhibit the opposite behavior (such as some paints, polymer solutions, and fluid with suspended particles) are referred to as _pseudoplastic_ or shear thinning fluids. 
+- Fluids for which the apparent viscosity increases with the rate of deformation (such as solutions with suspended starch or sand) are referred to as _dilatant_ or shear thickening fluids, and those that exhibit the opposite behavior (such as some paints, polymer solutions, and fluid with suspended particles) are referred to as _pseudoplastic_ or shear thinning fluids.
 - Some materials such as toothpaste can resist a finite shear and thus behave as a solid, but deform continuously when the shear stress exceeds the yield stress and behave as a fluid. Such materials are referred to as _Bingham plastics_.
 - In fluid mechanics, the ratio of dynamic viscosity to density appears frequently. For convenience, this ratio is given the name _kinematic viscosity_. Two common units of kinematic viscosity are: `m^2/s` and `stoke` (`1 stoke = 0.0001 m^2/s`).
 
@@ -124,22 +125,30 @@ More details will be added shortly.
 
 #### Surface Tension
 
-- It is observed that a drop of blood forms a hump on a horizontal glass; a drop of mercury forms a near-perfect sphere and can be rolled just like a steel ball over a smooth surface; water droplets from rain or dew hand fro branches or leaves of trees; a liquid fuel injected into an engine forms a mist of spherical droplets; water dripping from a  leaky faucet falls as nearly spherical droplets; a soap bubble released ito the air forms a nearly spherical shape; and water beads up into small drops on flower petals. [Ref.](https://g.co/kgs/ukgjNS)
+- It is observed that a drop of blood forms a hump on a horizontal glass; a drop of mercury forms a near-perfect sphere and can be rolled just like a steel ball over a smooth surface; water droplets from rain or dew hand fro branches or leaves of trees; a liquid fuel injected into an engine forms a mist of spherical droplets; water dripping from a leaky faucet falls as nearly spherical droplets; a soap bubble released ito the air forms a nearly spherical shape; and water beads up into small drops on flower petals. [Ref.](https://g.co/kgs/ukgjNS)
 - In these and other observances, liquid droplets behave like small balloons filled with the liquid, and the surface of the liquid acts like a stretched elastic membrane under tension. The pulling force that causes this tension acts parallel to the surface and is due to the attractive forces between the molecules of the liquid. The magnitude of this force per unit length is called **surface tension** and is usually expressed in `N/m`. This effect is also called _surface energy_ and is expressed in the equivalent unit of `N.m/m^2` or `J/m^2`. In this case, the value represents the stretching work that needs to be done to increase the surface area of the liquid by a unit amount.
 - To visualize how surface tension arises, we present a microscopic view by considering 2 liquid molecules, one at the surface and one deep within the liquid body. The attractive forces applied on the interior molecule by the surrounding molecules balance each other because of symmetry. But the attractive forces acting on the surface molecule are not symmetric, and the attractive forces applied by the gas molecules above are usually very small. Therefore, this a net attractive force acting on the molecule at the surface of the liquid, which tends to pull the molecules on the surface toward the interior of the liquid. This force is balanced by the repulsive forces from the molecules below the surface that are getting compressed. The result is that _the liquid minimizes its surface area_. This is the reason for the tendency of liquid droplets to attain a spherical shape, which has the minimum surface area for a given volume.
 
 #### Surface Tension Dependence on Temperature and Pressure
 
-- The surface tension varies greatly from substance to substance, and with temperature for a given substance. At `20 deg. C`, for example, the surface tension is `0.073 N/m` for water and `0.440 N/m` for mercury surrounded by atmospheric air. The surface tension of mercury is large enough that mercury droplets form nearly spherical balls that can be rolled like a solid ball on a smooth surface. 
-- The surface tension of a liquid, in general, decreases with temperature and becomes zero at the critical point (and thus there is no distinct liquid-vapor interface at temperatures above the critical point). 
+- The surface tension varies greatly from substance to substance, and with temperature for a given substance. At `20 deg. C`, for example, the surface tension is `0.073 N/m` for water and `0.440 N/m` for mercury surrounded by atmospheric air. The surface tension of mercury is large enough that mercury droplets form nearly spherical balls that can be rolled like a solid ball on a smooth surface.
+- The surface tension of a liquid, in general, decreases with temperature and becomes zero at the critical point (and thus there is no distinct liquid-vapor interface at temperatures above the critical point).
 - The effect of pressure on surface tension is usually negligible.
 - The surface tension of a substance can be changed considerably by adding _impurities_. Therefore, certain chemicals, called surfactants, can be added to a liquid to decrease its surface tension. For example, soaps and detergents lower the surface tension of water and enable it to penetrate the small openings between fibers for more effective washing. But this also means that devices whose operation depends on surface tension (such as heat pipes) can be destroyed by the presence of impurities due to poor workmanship.
 - We speak of surface tension for liquids only at liquid-liquid or liquid-gas interfaces. Therefore, it is imperatives that the adjacent liquid or gas be specified when specifying surface tension.
 - Surface tension determines the size of the liquid droplets that form, and so a droplet that keeps growing by the addition of more mass breaks down when the surface tension can no longer hold it together. This is like a ballon that bursts while being inflated when the pressure inside rises above the strength of the balloon material.
 
-#### Thermal Conductivity
-#### Heat Capacity
+---
 
+#### Heat and other forms of Energy
+
+Energy can exist in numerous forms such a thermal, mechanical, kinetic, potential, electrical, magnetic, chemical, and nuclear, and their sum constitutes the total energy of a system [Ref.](https://www.goodreads.com/book/show/28902.Heat_and_Mass_Transfer). The forms of energy related to the molecular structure of a system and the degree of molecular activity are referred to as the _microscopic energy_. The sum of all microscopic forms of energy is called the _internal energy_ of a system. Colour.
+
+Internal energy may be viewed as the sum of the kinetic and potential energies of the molecules. The portion of the internal energy of a system associated with the kinetic energy of the molecules is called _sensible energy_ or _sensible heat_. The average velocity and the degree of activity of the molecules are proportional to the temperature. Thus, at higher temperatures the molecules possess higher kinetic energy, and as a result, the system has a higher internal energy.
+
+#### Thermal Conductivity
+
+#### Heat Capacity
 
 ---
 
@@ -148,15 +157,14 @@ More details will be added shortly.
 9. Corresponding States (CS) methods
 10. Ideal gas enthalpy of formation
 11. Ideal gas Gibbs energy of formation
-22. Normal boiling point
-23. UNIQUAC
-24. Temperature of fusion
-25. Enthalpy of fusion
-26. PC-SAFT EOS
-27. Black Oil
-28. PVT Properties
-29. Gas Oil Ratio
-30. Basic sediments and water
-31. Paraffin, napthenes, and aromatics
-32. Stoichiometric coefficients
- 
+12. Normal boiling point
+13. UNIQUAC
+14. Temperature of fusion
+15. Enthalpy of fusion
+16. PC-SAFT EOS
+17. Black Oil
+18. PVT Properties
+19. Gas Oil Ratio
+20. Basic sediments and water
+21. Paraffin, napthenes, and aromatics
+22. Stoichiometric coefficients
