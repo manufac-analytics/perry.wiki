@@ -176,13 +176,21 @@ The thermal conductivities of materials vary over a wide range. The thermal cond
 
 #### Thermal Conductivity Dependence on Temperature and Pressure
 
-Temperature is a measure of the kinetic energies of the particles such as the molecules or atoms of a substance. In a liquid or gas, the kinetic energy of the molecules is due to their random translational motion as well as their vibrational and rotational motions. When 2 molecules possessing different kinetic energies collide, part of the kinetic energy of the more energetic (higher-temperature) molecule is transferred to the less energetic (lower-temperature) molecule, much the same as when 2 elastic balls of the same at different velocities collide and part of the kinetic energy of the faster ball is transferred to the slower one. [Ref.](https://www.goodreads.com/book/show/28902.Heat_and_Mass_Transfer)
+Temperature is a measure of the kinetic energies of the particles such as the molecules or atoms of a substance. In a liquid or gas, the kinetic energy of the molecules is due to their random translational motion as well as their vibrational and rotational motions. When 2 molecules possessing different kinetic energies collide, part of the kinetic energy of the more energetic (higher-temperature) molecule is transferred to the less energetic (lower-temperature) molecule, much the same as when 2 elastic balls of the same at different velocities collide and part of the kinetic energy of the faster ball is transferred to the slower one. The higher the temperature, the faster the molecules move, and the higher the number of such collisions, the better the heat transfer. [Ref.](https://www.goodreads.com/book/show/28902.Heat_and_Mass_Transfer)
 
-The higher the temperature, the faster the molecules move, and the higher the number of such collisions, the better the heat transfer.
+##### Gases
 
 The kinetic theory of gases predicts, and the experiments confirm, that the thermal conductivity of gases is proportional to the square root of the thermodynamic temperature and inversely proportional to the square root of the molar mass.
 
 The thermal conductivity of gases is independent of pressure in a wide range of pressures encountered in practice.
+
+##### Liquids
+
+The mechanism of heat conduction in a liquid is complicated by the fact that the molecules are more closely spaced, and they exert a stronger intermolecular force field. The thermal conductivity of liquids usually lie between those of solids and gases. The thermal conductivity of a substance is normally highest in the solid phase and lowest in the gas phase.
+
+The thermal conductivity of liquids is generally insensitive to pressure except near the thermodynamic critical point. Unlike gases, the thermal conductivities of most liquids decrease with increasing temperature, with water being a notable exception.
+
+Like gases, the conductivity of liquids decreases with increasing molar mass. Liquid metals such as mercury and sodium have high thermal conductivities and are very suitable for use in applications where a high heat transfer rate to a liquid is desired, as in nuclear power plants.
 
 #### Thermal Diffusivity
 
