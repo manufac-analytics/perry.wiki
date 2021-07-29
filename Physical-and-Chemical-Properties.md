@@ -192,6 +192,22 @@ The thermal conductivity of liquids is generally insensitive to pressure except 
 
 Like gases, the conductivity of liquids decreases with increasing molar mass. Liquid metals such as mercury and sodium have high thermal conductivities and are very suitable for use in applications where a high heat transfer rate to a liquid is desired, as in nuclear power plants.
 
+##### Solids
+
+In _solids_, heat conduction is due to 2 effects: (1) the lattice vibrational waves induced by the vibrational motions of the molecules positioned at relatively fixed positions in a periodic manner called a lattice and (2) the energy transported via the free flow of electrons in the solid. The thermal conductivity of a solid is obtained by adding the lattice and electronic components. The relatively high thermal conductivities of pure metals are primarily due to the electronic component. The lattice component of thermal conductivity strongly depends on the way the molecules are arranged. For example, diamond, which is a highly ordered crystalline solid, has the highest known thermal conductivity at room temperature.
+
+Unlike metals, which are good electrical and heat conductors, crystalline solids such as diamond and semiconductors such as silicon are good heat conductors but poor electrical conductors. As a result, such materials find wide-spread use in the electronics industry. Despite their high price, diamond heat sins are used in cooling of sensitive electronic components because of the excellent thermal conductivity of diamond. Silicon oil and gaskets are commonly used in the packaging of electronic components because they provide both good thermal contact and good electrical insulation.
+
+The thermal conductivity of an alloy of 2 metals is usually much lower than that of either metal. Even small amounts of foreign molecules in a pure metal seriously disrupt the transfer of heat in that metal. For example, the thermal conductivity of steel containing just `1%` of chrome is `62 W/m.K` while the thermal conductivities of iron and chromium are `83 W/m.K` and `95 W/m.K`, respectively.
+
+The variation of thermal conductivity over certain temperature ranges is negligible for some materials but significant for others. The thermal conductivities of certain solids exhibit dramatic increase at temperatures near absolute `0`, when these solids become superconductors. For example, the conductivity of copper reaches a maximum value of about `20000 W/m.K` which is about `50` times the conductivity at room temperature.
+
+Most liquids have relatively low thermal conductivities when compared to the thermal conductivity of solids. The thermal conductivity of commonly used heat transfer fluids (such as water or oil) can be considerably increased by adding small solid particles to the fluid. The name nanofluid refers to the suspension of nanometer-sized particles (with typical length scales of 1 to 100 nm), called nanoparticles, in conventional fluids. Nanofluids have been shown to enhance the thermal conductivity and convective heat transfer performance of the working (base) liquids.
+
+The temperature dependence of thermal conductivity causes considerable complexity in conduction analysis. Therefore, it is common practice to evaluate the thermal conductivity at the average temperature and treat it is as _constant_ in calculations.
+
+In heat transfer analysis, a material is normally assumed to be _isotropic_; that is, to have uniform properties in all directions. This assumption is realistic for most materials, except those that exhibit different structural characteristics in different directions, such as laminated composite materials and wood. The thermal conductivity of wood across the grain, for example, is different that that parallel to the grain.
+
 #### Thermal Diffusivity
 
 ---
