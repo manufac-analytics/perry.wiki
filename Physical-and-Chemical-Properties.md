@@ -20,7 +20,7 @@ More details will be added shortly.
 
 #### Critical Compressibility Factor
 
-- The **compressibility factor** measures the deviation of a real gas from ideal behaviour. [Ref.](https://books.google.co.in/books/about/A_Textbook_of_Chemical_Engineering_Therm.html?id=hE3haLe0HRMC)
+- The **compressibility factor** measures the deviation of a real gas from ideal behavior. [Ref.](https://books.google.co.in/books/about/A_Textbook_of_Chemical_Engineering_Therm.html?id=hE3haLe0HRMC)
 - It is the ratio of the volume of a real gas at a set of specified temperature and pressure to the volume occupied by the gas at the same temperature and pressure if it were an ideal gas.
 - The compressibility factor of a perfect gas has a value of unity at all conditions.
 - Since a real gas behave ideally as pressure is reduced, the compressibility factor of a real gas approached unity as the pressure is reduced to zero.
@@ -31,7 +31,7 @@ More details will be added shortly.
 
 #### Principle of Corresponding States
 
-- **Principle of Corresponding States** states that all gases when compared at the same reduced temperature and the reduced pressure, have **approximately** the same compressibility factor and all deviate from the ideal behaviour to the same extent. [Ref.](https://books.google.co.in/books/about/A_Textbook_of_Chemical_Engineering_Therm.html?id=hE3haLe0HRMC)
+- **Principle of Corresponding States** states that all gases when compared at the same reduced temperature and the reduced pressure, have **approximately** the same compressibility factor and all deviate from the ideal behavior to the same extent. [Ref.](https://books.google.co.in/books/about/A_Textbook_of_Chemical_Engineering_Therm.html?id=hE3haLe0HRMC)
 - The reduced variables are obtained by dividing the actual variables by the corresponding critical constants.
 - The compressibility factor of any single component substance is thus a function of only two properties, usually the reduced temperature and reduced pressure.
 - It is to be noted that this principle is only an approximation and works the best for gases composed of spherical molecules; for non-spherical or polar molecules it fails.
@@ -89,18 +89,18 @@ More details will be added shortly.
 
 #### Vapor Pressure
 
-- Temperature and pressure are dependent properties for pure substances during phase-change processes, and there is one-to-one correspondence between temperature and pressure. At a given pressure, the temperature at which a pure substance changes phase is called the saturation temperature. At a given pressure, the temperature at which a pure substance changes phase is called the _saturation temperature_. Likewise, at a goven temperature, the pressure at which a pure substance changes phase is called the _saturation pressure_.
+- Temperature and pressure are dependent properties for pure substances during phase-change processes, and there is one-to-one correspondence between temperature and pressure. At a given pressure, the temperature at which a pure substance changes phase is called the saturation temperature. At a given pressure, the temperature at which a pure substance changes phase is called the _saturation temperature_. Likewise, at a given temperature, the pressure at which a pure substance changes phase is called the _saturation pressure_.
 - The **vapor pressure** of a pure substance is defined as the pressure exerted by its vapor in phase equilibrium with its liquid at a given temperature. Vapor pressure is a property of the pure substance, and turns out to be identical to the saturation pressure of the liquid.
 - **Partial pressure**, on the other hand, is defined as the pressure of a gas or vapor in a mixture with other gases. For example, atmospheric air is a mixture of dry air and water vapor, and atmospheric air is the sum of the partial pressure of dry air and the partial pressure of water vapor. The partial pressure of water vapor constitutes a small fraction (usually under `3%`) of the atmospheric pressure since air is mostly nitrogen and oxygen.
 - The partial pressure of a vapor must be less than or equal to the vapor pressure if there is no liquid present. However, when both vapor and liquid are present and the system is in phase equilibrium, the partial pressure of the vapor must equal the vapor pressure, and the system is said to be saturated.
-- The rate of evaporation from open water bodies is controlled by the difference between the vapor pressure and the partial pressure. For example, the vapor pressure of water at `20 deg. C` is `2.34 kPa`. Therefore, a bucket of water at `20 deg. C` left in a room with dry air at `1 atm` will continue evaporating until one of two things happens: the water evaporates away (there is not enough water to establish phase equilibrium in the romm), or the evaporation stops when the partial pressure of the water vapor in the room rises to `2.34 kPa` at which point phase equilibrium is established.
+- The rate of evaporation from open water bodies is controlled by the difference between the vapor pressure and the partial pressure. For example, the vapor pressure of water at `20 deg. C` is `2.34 kPa`. Therefore, a bucket of water at `20 deg. C` left in a room with dry air at `1 atm` will continue evaporating until one of two things happens: the water evaporates away (there is not enough water to establish phase equilibrium in the room), or the evaporation stops when the partial pressure of the water vapor in the room rises to `2.34 kPa` at which point phase equilibrium is established.
 - For phase-change processes between the liquid and vapor phases of a pure substance, the saturation pressure and the vapor pressure are equivalent since the vapor is pure. Vapor pressure increases with temperature. Thus, a substance at higher pressure boils at higher temperature. For example, water boils at `134 deg. C` in a pressure cooker operating at `3 atm` absolute pressure, but it boils at `93 deg. C` in an ordinary pan at a `2000-m` elevation, where the atmospheric pressure is `0.8 atm`.
 
 #### Vapor Pressure and Cavitation
 
-- There is a possibility of the liquid pressure in liquid-flow systems dropping below the vapor pressure at some locations, and the resulting unplanned vaporization. For example, water at `10 deg. C` may vaporize and form bubbles at locations where the pressure drops below `1.23 kPa` (such as tip regions of impleller blades or suction sides of pumps). 
+- There is a possibility of the liquid pressure in liquid-flow systems dropping below the vapor pressure at some locations, and the resulting unplanned vaporization. For example, water at `10 deg. C` may vaporize and form bubbles at locations where the pressure drops below `1.23 kPa` (such as tip regions of impeller blades or suction sides of pumps). 
 - The vapor bubbles collapse as they are swept away from the low-pressure regions, generating highly destructive, extremely high pressure waves. 
-- This phenomemon, which is a common cause for drop in performance and even the erosion of impleller blades, is called **cavitation**, and is an important consideration in the design of hydraulic turbines and pumps.
+- This phenomenon, which is a common cause for drop in performance and even the erosion of impeller blades, is called **cavitation**, and is an important consideration in the design of hydraulic turbines and pumps.
 - Cavitation must be avoided (or at least minimized) in most flow systems since it reduces performance, generates annoying vibrations and noise, and causes  damage to equipment. The presence of cavitation in a flow system can be sensed by its characteristic tumbling sound.
 
 #### Viscosity
@@ -118,11 +118,14 @@ More details will be added shortly.
 
 - In general, the viscosity of fluid depends on both temperature and pressure, although the dependence on pressure is weak. For liquids, both dynamic and kinematic viscosities are practically independent of pressure, and any small variation with pressure is usually disregarded, except at extremely high pressures.
 - For gases, this is also the case for dynamic viscosity (at low to moderate pressure), but not for kinematic viscosity since the density of a gas is proportional to its pressure.
-- Viscosity is due to the internal frictional force that develops between different layers of fluids as they are forced to move relative to each other. The viscosity of a fluid is directly related to the pumping power needed to transport a fluid in a pipe or to move a body through a fluid. Viscosity is caused by the cohesive forces between the molecules in liquids and by the molecular collisions in gases, and it varies greatly with temperature. The viscosity of liquids decreases with temperature, whereas the viscosity of gases increases with temperature. This is because in a liquid the molecules possess more energy at higher temperatures, and they can oppose the large cohesive intermolecular forces more strongly. As a result, the energised liquid molecules can move more freely.
+- Viscosity is due to the internal frictional force that develops between different layers of fluids as they are forced to move relative to each other. The viscosity of a fluid is directly related to the pumping power needed to transport a fluid in a pipe or to move a body through a fluid. Viscosity is caused by the cohesive forces between the molecules in liquids and by the molecular collisions in gases, and it varies greatly with temperature. The viscosity of liquids decreases with temperature, whereas the viscosity of gases increases with temperature. This is because in a liquid the molecules possess more energy at higher temperatures, and they can oppose the large cohesive intermolecular forces more strongly. As a result, the energized liquid molecules can move more freely.
 - In a gas, the intermolecular forces are negligible, and the gas molecules at high temperatures move randomly at higher velocities. This results in more molecular collisions per unit volume per unit time and therefore in greater resistance to flow. The kinetic theory of gases predicts the viscosity of gases to be proportional to the square root of temperature.
 - Note that the viscosities of different fluids can differ by several orders of magnitude. Liquids, in general, are much more viscous than gases.
 
 #### Surface Tension
+
+- It is observed that a drop of blood forms a hump on a horizontal glass; a drop of mercury forms a near-perfect sphere and can be rolled just like a steel ball over a smooth surface; water droplets from rain or dew hand fro branches or leaves of trees; a liquid fuel injected into an engine forms a mist of spherical droplets; water dripping from a  leaky faucet falls as nearly spherical droplets; a soap bubble released ito the air forms a nearly spherical shape; and water beads up into small drops on flower petals.
+- In these and other observances, liquid droplets behave like small balloons filled with the liquid, and the surface of the liquid acts like a stretched elastic membrane under tension.
 
 #### Thermal Conductivity
 #### Heat Capacity
