@@ -130,7 +130,10 @@ More details will be added shortly.
 
 #### Surface Tension Dependence on Temperature and Pressure
 
-- The surface tension varies greatly from substance to substance, and with temperature for a given substance. At `20 deg. C`, for example, the surface tension is `0.073 N/m` for water and `0.440 N/m` for mercury surrounded by atmospheric air.
+- The surface tension varies greatly from substance to substance, and with temperature for a given substance. At `20 deg. C`, for example, the surface tension is `0.073 N/m` for water and `0.440 N/m` for mercury surrounded by atmospheric air. The surface tension of mercury is large enough that mercury droplets form nearly spherical balls that can be rolled like a solid ball on a smooth surface. 
+- The surface tension of a liquid, in general, decreases with temperature and becomes zero at the critical point (and thus there is no distinct liquid-vapor interface at temperatures above the critical point). 
+- The effect of pressure on surface tension is usually negligible.
+- The surface tension of a substance can be changed considerably by adding _impurities_. Therefore, certain chemicals, called surfactants, can be added to a liquid to decrease its surface tension. For example, soaps and detergents lower the surface tension of water and enable it to penetrate the small openings between fibers for more effective washing. But this also means that devices whose operation depends on surface tension (such as heat pipes) can be destroyed by the presence of impurities due to poor workmanship.
 
 #### Thermal Conductivity
 #### Heat Capacity
