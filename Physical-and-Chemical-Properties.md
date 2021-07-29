@@ -142,11 +142,15 @@ More details will be added shortly.
 
 #### Heat and other forms of Energy
 
-Energy can exist in numerous forms such a thermal, mechanical, kinetic, potential, electrical, magnetic, chemical, and nuclear, and their sum constitutes the total energy of a system [Ref.](https://www.goodreads.com/book/show/28902.Heat_and_Mass_Transfer). The forms of energy related to the molecular structure of a system and the degree of molecular activity are referred to as the _microscopic energy_. The sum of all microscopic forms of energy is called the _internal energy_ of a system. Colour.
+Energy can exist in numerous forms such a thermal, mechanical, kinetic, potential, electrical, magnetic, chemical, and nuclear, and their sum constitutes the total energy of a system. The forms of energy related to the molecular structure of a system and the degree of molecular activity are referred to as the _microscopic energy_. The sum of all microscopic forms of energy is called the _internal energy_ of a system. [Ref.](https://www.goodreads.com/book/show/28902.Heat_and_Mass_Transfer)
 
 Internal energy may be viewed as the sum of the kinetic and potential energies of the molecules. The portion of the internal energy of a system associated with the kinetic energy of the molecules is called _sensible energy_ or _sensible heat_. The average velocity and the degree of activity of the molecules are proportional to the temperature. Thus, at higher temperatures the molecules possess higher kinetic energy, and as a result, the system has a higher internal energy.
 
 The internal energy is also associated with the intermolecular forces between the molecules of a system. These are the forces that bind the molecules to each other, and, as one would expect, they are strongest in solids and weakest in gases. If sufficient energy is added to the molecules of a solid or liquid, they will overcome these molecular forces and simply break away, turning the system to a gas. This is a phase change process, and because of this added energy, a system in the gas phase is at higher internal energy level that it is in the solid or the liquid phase colour. The internal energy associated with the phase is called _latent energy_ or _latent heat_.
+
+The changes mentioned above can occur without a change in the chemical composition of a system. Most heat transfer problems fall into this category, and one does not need to pay any attention to the forces binding the atoms in a molecule together. The internal energy associated with the atomic bonds in a molecule is called _chemical (or bond) energy_, whereas the internal energy associated with the bonds within the nucleus of the atom itself is called _nuclear energy_. The chemical and nuclear energies are absorbed or released during chemical and nuclear reactions, respectively.
+
+In the analysis of systems that involve fluid flow, we often encounter the combination of internal energy and _flow energy_. For the sake of simplicity and convenience, this combination is defined as _enthalpy_. Flow energy is the energy needed to push a fluid and to maintain flow. In the energy analysis of flowing fluids, it is convenient to treat the flow energy as part of the energy of the fluid and to represent the microscopic energy of a fluid stream by enthalpy.
 
 #### Thermal Conductivity
 
