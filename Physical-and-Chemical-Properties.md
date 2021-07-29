@@ -218,7 +218,7 @@ In the transient heat conduction analysis, **thermal diffusivity** represent how
 
 The larger the thermal diffusivity, the faster the propagation of heat into the medium. A small value of thermal diffusivity means that heat is mostly absorbed by the material and a small amount of heat is conducted further.
 
-At `20 deg. C`, the the thermal diffusivity ranges from `0.14e-6 m^2/s` for water to `149e-6 m^2/s` for silver, which is a difference of more than a thousand times. Also note that the thermal diffusivities of beef and water are the same. This is not surprising, since meat as well as fresh vegetables and fruits are mostly water, and thus they possess the thermal properties of water.
+At `20 deg. C`, the thermal diffusivity ranges from `0.14e-6 m^2/s` for water to `149e-6 m^2/s` for silver, which is a difference of more than a thousand times. Also note that the thermal diffusivities of beef and water are the same. This is not surprising, since meat as well as fresh vegetables and fruits are mostly water, and thus they possess the thermal properties of water.
 
 ---
 
