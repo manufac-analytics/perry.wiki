@@ -152,6 +152,10 @@ The changes mentioned above can occur without a change in the chemical compositi
 
 In the analysis of systems that involve fluid flow, we often encounter the combination of internal energy and _flow energy_. For the sake of simplicity and convenience, this combination is defined as _enthalpy_. Flow energy is the energy needed to push a fluid and to maintain flow. In the energy analysis of flowing fluids, it is convenient to treat the flow energy as part of the energy of the fluid and to represent the microscopic energy of a fluid stream by enthalpy.
 
+#### Specific Heat
+
+**Specific heat** is defined as the energy required to raise the temperature of a unit mass of a substance by `1 deg.`. In general, this energy depends on how the process is executed. We are usually interested in 2 kinds of specific heats: specific heat at constant volume and specific heat at constant pressure. The _specific heat at constant volume_ can be viewed as the energy required to raise the temperature of a unit mass of a substance by `1 deg.` as the volume is held constant. The energy required to do the same as the pressure is held constant is the _specific heat at constant pressure_.
+
 #### Thermal Conductivity
 
 #### Heat Capacity
