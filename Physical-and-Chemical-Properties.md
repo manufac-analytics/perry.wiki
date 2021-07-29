@@ -1,6 +1,4 @@
-#### Important Physical & Chemical Properties, Models and Concepts
-
-More details will be added shortly.
+### Important Physical & Chemical Properties, Models and Concepts
 
 #### Critical Temperature, Pressure and Volume
 
@@ -165,6 +163,16 @@ A common unit for specific heat is `kJ/kg.K`.
 The specific heats of a substance, in general, depend on 2 independent properties such as temperature and pressure. For an ideal gas, however, they depend on temperature only. At low pressures, all real gases approach ideal gas behavior, and therefore their specific heats depend on temperature only. The specific heat of incompressible substances also depend on temperature only.
 
 #### Thermal Conductivity
+
+We have seen that different materials store heat differently, and we have defined the property specific heat as a measure of a material's ability to store thermal energy. For example, specific heat of water is `4.18 kJ/kg-C` and of iron is `0.45 kJ/kg.C` at room temperature, which indicates that water can store 10 times the energy that iron can per unit mass. [Ref.](https://www.goodreads.com/book/show/28902.Heat_and_Mass_Transfer)
+
+Likewise, the **thermal conductivity** is a measure of a material's ability to conduct heat. For example, the thermal conductivities of water and iron, at room temperature, are `0.607 W/m.K` and `80.2 W/m.K`, which indicates that iron conducts heat more than 100 times faster than water can.
+
+Thus we say that water is a poor heat conductor relative to iron, although water is an excellent medium for storing thermal energy.
+
+Thermal conductivity of a material can be defined as the rate of heat transfer through a unit thickness of the material per unit area per unit temperature difference. The thermal conductivity of a material is a measure of the ability of the material to conduct. Materials such as copper and silver are good heat conductors and materials such as rubber, wood, and Styrofoam are poor conductors of heat.
+
+The thermal conductivities of materials vary over a wide range. The thermal conductivities of gases such as air vary by a factor of `10^4` from those of pure metals such as copper. Note that pure crystals and metals have the highest thermal conductivities, and gases and insulating materials have the lowest. One of the best solid insulators compared to the conventional insulators is _aerogel_.
 
 #### Thermal Diffusivity
 
