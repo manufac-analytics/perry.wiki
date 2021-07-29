@@ -146,6 +146,8 @@ Energy can exist in numerous forms such a thermal, mechanical, kinetic, potentia
 
 Internal energy may be viewed as the sum of the kinetic and potential energies of the molecules. The portion of the internal energy of a system associated with the kinetic energy of the molecules is called _sensible energy_ or _sensible heat_. The average velocity and the degree of activity of the molecules are proportional to the temperature. Thus, at higher temperatures the molecules possess higher kinetic energy, and as a result, the system has a higher internal energy.
 
+The internal energy is also associated with the intermolecular forces between the molecules of a system. These are the forces that bind the molecules to each other, and, as one would expect, they are strongest in solids and weakest in gases. If sufficient energy is added to the molecules of a solid or liquid, they will overcome these molecular forces and simply break away, turning the system to a gas. This is a phase change process, and because of this added energy, a system in the gas phase is at higher internal energy level that it is in the solid or the liquid phase colour. The internal energy associated with the phase is called _latent energy_ or _latent heat_.
+
 #### Thermal Conductivity
 
 #### Heat Capacity
