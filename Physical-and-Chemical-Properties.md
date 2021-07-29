@@ -134,6 +134,8 @@ More details will be added shortly.
 - The surface tension of a liquid, in general, decreases with temperature and becomes zero at the critical point (and thus there is no distinct liquid-vapor interface at temperatures above the critical point). 
 - The effect of pressure on surface tension is usually negligible.
 - The surface tension of a substance can be changed considerably by adding _impurities_. Therefore, certain chemicals, called surfactants, can be added to a liquid to decrease its surface tension. For example, soaps and detergents lower the surface tension of water and enable it to penetrate the small openings between fibers for more effective washing. But this also means that devices whose operation depends on surface tension (such as heat pipes) can be destroyed by the presence of impurities due to poor workmanship.
+- We speak of surface tension for liquids only at liquid-liquid or liquid-gas interfaces. Therefore, it is imperatives that the adjacent liquid or gas be specified when specifying surface tension.
+- Surface tension determines the size of the liquid droplets that form, and so a droplet that keeps growing by the addition of more mass breaks down when the surface tension can no longer hold it together. This is like a ballon that bursts while being inflated when the pressure inside rises above the strength of the balloon material.
 
 #### Thermal Conductivity
 #### Heat Capacity
