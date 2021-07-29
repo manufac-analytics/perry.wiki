@@ -154,7 +154,11 @@ In the analysis of systems that involve fluid flow, we often encounter the combi
 
 #### Specific Heat
 
-**Specific heat** is defined as the energy required to raise the temperature of a unit mass of a substance by `1 deg.`. In general, this energy depends on how the process is executed. We are usually interested in 2 kinds of specific heats: specific heat at constant volume and specific heat at constant pressure. The _specific heat at constant volume_ can be viewed as the energy required to raise the temperature of a unit mass of a substance by `1 deg.` as the volume is held constant. The energy required to do the same as the pressure is held constant is the _specific heat at constant pressure_.
+**Specific heat** is defined as the energy required to raise the temperature of a unit mass of a substance by `1 deg.`. In general, this energy depends on how the process is executed. We are usually interested in 2 kinds of specific heats: specific heat at constant volume and specific heat at constant pressure. The _specific heat at constant volume_ can be viewed as the energy required to raise the temperature of a unit mass of a substance by `1 deg.` as the volume is held constant. The energy required to do the same as the pressure is held constant is the _specific heat at constant pressure_. [Ref.](https://www.goodreads.com/book/show/28902.Heat_and_Mass_Transfer)
+
+The specific heat at constant pressure is greater than specific heat at constant volume because at constant pressure the system is allowed to expand, and the energy for this expansion work must also be supplied to the system. For ideal gases, these 2 specific heats are related to each other by:
+
+> > <img src="https://render.githubusercontent.com/render/math?math=c_P = R + c_V">
 
 #### Thermal Conductivity
 
